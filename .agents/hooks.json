@@ -1,0 +1,20 @@
+{
+  "backend-test": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "{백엔드_테스트_커맨드}",
+        "timeout": 120
+      }
+    ]
+  },
+  "frontend-test": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "{프론트_테스트_커맨드}",
+        "timeout": 60
+      }
+    ]
+  }
+}
